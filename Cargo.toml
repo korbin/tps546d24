@@ -1,0 +1,10 @@
+[package]
+name = "tps546d24"
+version = "0.0.0"
+authors = [ "Korbin Hoffman <k1@k1.io>" ]
+license = "MIT"
+description = "Placeholder crate for an async tps546d24 PMBus driver"
+edition = "2024"
+repository = "https://github.com/korbin/tps546d24"
+
+[dependencies]
